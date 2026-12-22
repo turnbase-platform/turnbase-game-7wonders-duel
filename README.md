@@ -3,7 +3,7 @@
 > Part of [TurnBase](https://github.com/turnbase-platform/turnbase), a platform for turn-based multiplayer games — this is a game built on the SDK. Start at the [umbrella README](https://github.com/turnbase-platform/turnbase#readme).
 
 7 Wonders Duel for TurnBase. A **consumer** of the published GDK, like `turnbase-game-tictactoe`: the
-backend (Java 21, runs in Espresso) compiles against `io.github.turnbase-platform:turnbase-sdk` (scope `provided`)
+backend (Java 21, runs in a gVisor sandbox) compiles against `io.github.turnbase-platform:turnbase-sdk` (scope `provided`)
 and the frontend (React 19) bundles `@turnbase-platform/gdk`. A dependency on `turnbase-game-host` or
 `turnbase-common` is banned by the enforcer.
 

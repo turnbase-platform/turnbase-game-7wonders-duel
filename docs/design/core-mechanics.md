@@ -41,7 +41,7 @@ Source of truth for the rules: `docs/rules/` (`INDEX.md`, then `base.md` §10). 
 
 ## 3. Constraints
 
-- Java 21 in Espresso: no Java 22+ APIs, no I/O, no clocks, no unseeded randomness
+- Java 21 in a gVisor sandbox: no Java 22+ APIs, no I/O, no clocks, no unseeded randomness
   (`backend-gdk-api.md` §9). All randomness from `InitContext.seed()`; the RNG position is part of
   the state.
 - **The domain model does not bend to the GDK's serialization rules.** The engine uses ordinary
