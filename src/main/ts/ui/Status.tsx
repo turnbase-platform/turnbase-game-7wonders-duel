@@ -24,7 +24,7 @@ export function Status({ session, seats }: { session: Session; seats: Seats }) {
       <b className="phase">
         {view.phase === "AGE" ? `Age ${ROMAN[view.age] ?? String(view.age)}` : view.phase}
       </b>
-      {" · "}
+      {" - "}
       <span
         // A new key restarts the pulse for every action that grants a replay.
         key={replay === null ? "turn" : `pulse-${String(replay)}`}

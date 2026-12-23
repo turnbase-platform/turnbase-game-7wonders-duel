@@ -157,7 +157,7 @@ export function present(badge: Badge): Glyph[] {
       return [glyph("trade", null, "coins from trading")];
     case "reduction":
       return [
-        glyph("discount", `−${amount}`, `${amount} resources cheaper`),
+        glyph("discount", `-${amount}`, `${amount} resources cheaper`),
         ...of.map((t) => target(t)),
       ];
     case "fixedPrice":

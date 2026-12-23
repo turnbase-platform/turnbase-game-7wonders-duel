@@ -198,7 +198,7 @@ export function Board({ session, send, layout: fixed }: Props) {
                 setDrawer(null);
               }}
             >
-              ×
+              x
             </button>
             {drawer === "log" ? (
               <Log session={session} />

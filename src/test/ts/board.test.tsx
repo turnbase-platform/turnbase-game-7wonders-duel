@@ -150,7 +150,7 @@ describe("Board", () => {
     );
     const cells = [...(table?.querySelectorAll(".quote__line [role='cell']") ?? [])];
     expect(cells.slice(0, 5).map((c) => c.textContent)).toEqual(["2", "1", "0", "1", "3"]);
-    expect(cells.slice(5).map((c) => c.textContent)).toEqual(["2", "–", "–", "–", "2"]);
+    expect(cells.slice(5).map((c) => c.textContent)).toEqual(["2", "-", "-", "-", "2"]);
     expect(table?.querySelector(".quote__line svg.icon")).not.toBeNull();
     const sums = [...(table?.querySelectorAll(".quote__sum") ?? [])].map((r) => r.textContent);
     expect(sums).toEqual(["Total5"]);
@@ -677,7 +677,7 @@ describe("Board", () => {
       show(after(event({ kind: "coins", player: TWO.id, amount: -2 })), "medium");
 
       const loss = document.body.querySelector(".coinfx.is-loss");
-      expect(loss?.getAttribute("aria-label")).toBe("−2 coins");
+      expect(loss?.getAttribute("aria-label")).toBe("-2 coins");
       expect(loss?.querySelectorAll(".coinfx__coin")).toHaveLength(2);
       expect(document.body.querySelectorAll(".coinfx")).toHaveLength(1);
     });
@@ -695,7 +695,7 @@ describe("Board", () => {
 
       expect(
         [...document.body.querySelectorAll(".coinfx")].map((f) => f.getAttribute("aria-label")),
-      ).toEqual(["−2 coins"]);
+      ).toEqual(["-2 coins"]);
     });
 
     it("pulses the turn marker when the seat plays again", () => {

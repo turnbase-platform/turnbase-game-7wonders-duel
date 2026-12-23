@@ -19,7 +19,7 @@ const GOLDEN_ANGLE = 2.399963;
 
 /** `+2 coins` / `−2 coins`: what a coins cue says to a screen reader. */
 function described(amount: number): string {
-  return `${amount < 0 ? "−" : "+"}${String(Math.abs(amount))} coins`;
+  return `${amount < 0 ? "-" : "+"}${String(Math.abs(amount))} coins`;
 }
 
 const SHAKE: Keyframe[] = [

@@ -49,9 +49,9 @@ export function QuoteTable({ quote }: { quote: QuoteView }) {
             <Icon id="coin" />
           </span>
           <span role="cell">{quote.coins}</span>
-          <span role="cell">–</span>
-          <span role="cell">–</span>
-          <span role="cell">–</span>
+          <span role="cell">-</span>
+          <span role="cell">-</span>
+          <span role="cell">-</span>
           <span role="cell">{quote.coins}</span>
         </span>
       )}

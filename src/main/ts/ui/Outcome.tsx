@@ -109,7 +109,7 @@ export function Outcome({
           setAside(false);
         }}
       >
-        {headline} · results
+        {headline} - results
       </button>
     );
   }

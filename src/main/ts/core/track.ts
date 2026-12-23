@@ -44,7 +44,7 @@ export interface Track {
   fields: Field[];
 }
 
-const signed = (n: number): string => (n < 0 ? `−${String(-n)}` : `+${String(n)}`);
+const signed = (n: number): string => (n < 0 ? `-${String(-n)}` : `+${String(n)}`);
 /** The tile index of a position. */
 const at = (position: number): number => position + CAPITAL;
 
@@ -62,7 +62,7 @@ function zoneOf(position: number): number {
 function titleOf(position: number, distance: number): string {
   const shields = `${signed(distance)} shields`;
   return Math.abs(position) === CAPITAL
-    ? `${shields} · Capital: Military Supremacy for the other player`
+    ? `${shields}. Capital: Military Supremacy for the other player`
     : shields;
 }
 

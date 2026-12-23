@@ -8,6 +8,6 @@ interface Props {
 }
 
 export function App({ session, send }: Props) {
-  if (session.view === null || session.catalog === null) return <p>Waiting for the game…</p>;
+  if (session.view === null || session.catalog === null) return <p>Waiting for the game...</p>;
   return <Board session={session} send={send} />;
 }

@@ -66,14 +66,14 @@ describe("trackOf tiles", () => {
   it("gives every other tile its distance as a hover title", () => {
     const { tiles, pawn } = trackOf(pawnAt(TWO, 2), catalog, seats);
     expect(tiles.find((t) => t.position === 5)?.title).toBe("+3 shields");
-    expect(tiles.find((t) => t.position === -1)?.title).toBe("−3 shields");
+    expect(tiles.find((t) => t.position === -1)?.title).toBe("-3 shields");
     expect(tiles[pawn]?.title).toBeNull();
   });
 
   it("says on a capital's hover what reaching it means", () => {
     const { tiles } = trackOf(pawnAt(TWO, 2), catalog, seats);
-    expect(tiles[18]?.title).toBe("+7 shields · Capital: Military Supremacy for the other player");
-    expect(tiles[0]?.title).toBe("−11 shields · Capital: Military Supremacy for the other player");
+    expect(tiles[18]?.title).toBe("+7 shields. Capital: Military Supremacy for the other player");
+    expect(tiles[0]?.title).toBe("-11 shields. Capital: Military Supremacy for the other player");
   });
 });
 
