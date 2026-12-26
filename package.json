@@ -9,7 +9,7 @@
     "node": ">=22.20.0"
   },
   "scripts": {
-    "build": "esbuild src/main/ts/main.tsx --bundle --format=esm --target=es2022 --minify --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=target/bundle/frontend/main.js",
+    "build": "esbuild src/main/ts/main.tsx --bundle --format=esm --target=es2022 --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\" --outfile=target/bundle/frontend/main.js",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src/main/ts src/test/ts dev vite.config.ts",
     "format": "prettier --write \"{src,dev}/**/*.{ts,tsx}\" vite.config.ts",

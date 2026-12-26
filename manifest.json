@@ -14,6 +14,12 @@
     "publisher": "Repos Production",
     "year": 2015
   },
+  "ageRating": 7,
+  "contentWarnings": [],
+  "license": "Apache-2.0",
+  "assetCredits": [
+    { "name": "React 19", "author": "Meta Platforms, Inc. and affiliates", "license": "MIT", "source": "https://react.dev/" }
+  ],
   "tags": ["cards", "strategy", "two-player"],
   "capabilities": { "ai": false, "spectators": true, "midGameJoin": false },
   "teamTemplates": [
